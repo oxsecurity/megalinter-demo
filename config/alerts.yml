@@ -1,4 +1,4 @@
+---
 alerts:
   cities: [Paris, Lyon, Marseille]
-  levels: [low, medium, high]
-  levels: [storm]
+  levels: [low, medium, high, storm]

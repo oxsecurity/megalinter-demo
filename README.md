@@ -12,6 +12,6 @@ animation on the [MegaLinter home page](https://megalinter.io/latest/).
 
 ## Weather alerts
 
-#### Configuration
+### Configuration
 
-Alerts are sent when we recieve a storm warning for a city of `config/alerts.yml`.
+Alerts are sent when we receive a storm warning for a city of `config/alerts.yml`.
