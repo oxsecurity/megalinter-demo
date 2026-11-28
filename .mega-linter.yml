@@ -1,0 +1,22 @@
+# Configuration of MegaLinter: https://megalinter.io/latest/config-file/
+# The same linters run in CI (Docker) and on your machine (native mode)
+ENABLE_LINTERS:
+  - BASH_SHELLCHECK
+  - DOCKERFILE_HADOLINT
+  - MARKDOWN_MARKDOWNLINT
+  - PYTHON_BANDIT
+  - PYTHON_RUFF
+  - PYTHON_RUFF_FORMAT
+  - SPELL_TYPOS
+  - YAML_YAMLLINT
+NATIVE_LINTERS:
+  - BASH_SHELLCHECK
+  - DOCKERFILE_HADOLINT
+  - MARKDOWN_MARKDOWNLINT
+  - PYTHON_BANDIT
+  - PYTHON_RUFF
+  - PYTHON_RUFF_FORMAT
+  - SPELL_TYPOS
+  - YAML_YAMLLINT
+SHOW_ELAPSED_TIME: true
+FILEIO_REPORTER: false
