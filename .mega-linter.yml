@@ -2,20 +2,37 @@
 # Configuration of MegaLinter: https://megalinter.io/latest/config-file/
 # The same linters run in CI (Docker) and on your machine (native mode)
 ENABLE_LINTERS:
+  - ACTION_ACTIONLINT
   - BASH_SHELLCHECK
+  - BASH_SHFMT
   - DOCKERFILE_HADOLINT
+  - JSON_JSONLINT
+  - JSON_PRETTIER
   - MARKDOWN_MARKDOWNLINT
   - PYTHON_BANDIT
+  - PYTHON_BLACK
+  - PYTHON_ISORT
   - PYTHON_RUFF
+  - REPOSITORY_BETTERLEAKS
   - SPELL_TYPOS
   - YAML_YAMLLINT
 NATIVE_LINTERS:
+  - ACTION_ACTIONLINT
   - BASH_SHELLCHECK
+  - BASH_SHFMT
   - DOCKERFILE_HADOLINT
+  - JSON_JSONLINT
+  - JSON_PRETTIER
   - MARKDOWN_MARKDOWNLINT
   - PYTHON_BANDIT
+  - PYTHON_BLACK
+  - PYTHON_ISORT
   - PYTHON_RUFF
+  - REPOSITORY_BETTERLEAKS
   - SPELL_TYPOS
   - YAML_YAMLLINT
+# On your machine, the linters fix what they can before your coding agent has to.
+# In CI, .github/workflows/mega-linter.yml sets APPLY_FIXES to none: the errors of this demo are deliberate
+APPLY_FIXES: all
 SHOW_ELAPSED_TIME: true
 FILEIO_REPORTER: false

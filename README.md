@@ -9,3 +9,9 @@ animation on the [MegaLinter home page](https://megalinter.io/latest/).
 
 - In CI: see [the MegaLinter workflow](.github/workflows/mega-linter.yml)
 - On your machine, without Docker: `npx mega-linter-runner@beta --native`
+
+## Weather alerts
+
+#### Configuration
+
+Alerts are sent when we recieve a storm warning for a city of `config/alerts.yml`.
